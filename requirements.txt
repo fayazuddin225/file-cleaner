@@ -1,0 +1,9 @@
+pandas
+openpyxl
+langgraph
+langchain
+langchain-google-genai
+google-generativeai
+tqdm
+python-dotenv
+streamlit
